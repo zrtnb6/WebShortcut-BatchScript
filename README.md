@@ -1,5 +1,7 @@
 # 批量创建网站快捷方式脚本
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 ## 项目简介
 
 本项目用于**批量创建常用网站的快捷方式**，可一键生成 `.url` 文件，便于快速访问你的常用网站
